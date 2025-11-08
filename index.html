@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // prompt yordamida Foydalanuvchidan son kiriting va uni butun songa aylantiring
+        function MyFc() {
+            let son = prompt("Son kiriting:");
+            console.log(parseInt(son)); // 10
+        }
+        MyFc(); 10.5
+        // Kasr sonni 2 xonagacha yaxlitlash
+        let num = 3.14239;
+        console.log(num.toFixed(2)); // 3.14
+        //  Foydalanuvchi kiritgan qiymat raqam ekanligini tekshiring
+        function MyFc2() {
+            let qiymat = prompt("Qiymat kiriting:");
+            console.log(isNaN(qiymat) ? "Raqam emas" : "Raqam");
+        }
+        MyFc2();
+        // prompt yordamida Kiritilgan sonning absolyut (musbat) qiymatini topish
+        function MyFc3() {
+            let son = prompt("Son kiriting:");
+            console.log(Math.abs(son));
+        }
+        MyFc3();
+        // Talaba haqida obyekt yarating (ism, yosh, yo‘nalish) va uni konsolga chiqarish
+        let talaba = {
+            ism: "Salohiddin",
+            yosh: 20,
+            yonalish: "Informatika"
+        };
+        console.log(talaba);
+        // Obyektdagi barcha kalitlarni (keys) ajratib olish
+        console.log(Object.keys(talaba));
+        // Obyektdagi barcha qiymatlarni (values) ajratib olish
+        console.log(Object.values(talaba));
+        // Obyektga yangi kalit-qiymat juftligini qo‘shing va natijani chiqarish
+        talaba.email = "salohiddin@example.com";
+        console.log(talaba);
+        // 0 dan 50 gacha tasodifiy son hosil qilish
+        let tasodifiySon = Math.floor(Math.random() * 51);
+        console.log(tasodifiySon);
+        // Uchta sondan eng kattasini toping.
+        let a = 5;
+        let b = 10;
+        let c = 3;
+        let engKatta = Math.max(a, b, c);
+        console.log(engKatta);
+        // Sonning kvadrat ildizini hisoblang.
+        let kvadratIldiz = Math.sqrt(engKatta);
+        console.log(kvadratIldiz);
+        // Berilgan sonni pastga (floor) va yuqoriga (ceil) yaxlitlang.                                                                                                                                          
+        let pastga = Math.floor(kvadratIldiz);
+        let yuqoriga = Math.ceil(kvadratIldiz);
+        console.log(pastga);
+        console.log(yuqoriga);
+        // Hozirgi sana va vaqtni ekranga chiqaring.
+        let hozirgiVaqt = new Date();
+        console.log(hozirgiVaqt);
+        //  Faqat yil, oy va kun qismini alohida ko‘rsating.
+        console.log(hozirgiVaqt.getFullYear());
+        console.log(hozirgiVaqt.getMonth() + 1);
+        console.log(hozirgiVaqt.getDate());
+        //  Hozirgi vaqtning soat, daqiqa va sekund qismini chiqaring.
+        console.log(hozirgiVaqt.getHours());
+        console.log(hozirgiVaqt.getMinutes());
+        console.log(hozirgiVaqt.getSeconds());
+
+    </script>
+</body>
+
+</html>
